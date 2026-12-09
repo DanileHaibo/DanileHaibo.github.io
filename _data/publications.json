@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:10:48.635Z",
-  "total_citations": 109,
+  "generated_at": "2026-12-09T10:50:09.457Z",
+  "total_citations": 110,
   "papers": [
     {
       "id": "2026-sparsity",
@@ -37,8 +37,16 @@
     {
       "id": "2026-gm-skip",
       "title": "GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models",
-      "citations": null,
-      "semantic_scholar": null
+      "citations": 1,
+      "semantic_scholar": {
+        "paper_id": "2effd9d2d267e4376cd03931d25df50406a95d9e",
+        "external_ids": {
+          "ArXiv": "2508.18227",
+          "DBLP": "journals/corr/abs-2508-18227",
+          "DOI": "10.1109/CVPRF71909.2026.00276",
+          "CorpusId": 280711557
+        }
+      }
     },
     {
       "id": "2025-modeseq",
