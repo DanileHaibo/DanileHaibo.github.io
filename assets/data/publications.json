@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T12:56:21.851Z",
-  "total_citations": 110,
+  "generated_at": "2026-12-15T19:14:49.111Z",
+  "total_citations": 112,
   "papers": [
     {
       "id": "2026-sparsity",
@@ -93,7 +93,7 @@
     {
       "id": "2024-behaviorgpt",
       "title": "BehaviorGPT: Smart Agent Simulation for Autonomous Driving with Next-Patch Prediction",
-      "citations": 79,
+      "citations": 81,
       "semantic_scholar": {
         "paper_id": "685983c3d4348af2e130b71ac8f843526b311959",
         "external_ids": {
