@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T06:19:27.754Z",
-  "total_citations": 113,
+  "generated_at": "2026-12-23T05:39:55.055Z",
+  "total_citations": 117,
   "papers": [
     {
       "id": "2026-sparsity",
@@ -31,7 +31,7 @@
     {
       "id": "2026-nav-ee",
       "title": "Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving",
-      "citations": 3,
+      "citations": 7,
       "semantic_scholar": {
         "paper_id": "97228522c1da9880235b451351103b054b8620f9",
         "external_ids": {
